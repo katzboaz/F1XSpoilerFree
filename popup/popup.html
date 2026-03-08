@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>F1X Spoiler Free</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <span class="logo">F1X</span>
+      <span class="subtitle">Spoiler Free</span>
+    </div>
+
+    <div class="status-row">
+      <div class="status-info">
+        <div class="status-label" id="status-label">Checking...</div>
+        <div class="status-sub" id="status-sub"></div>
+      </div>
+      <label class="toggle-switch">
+        <input type="checkbox" id="filter-toggle">
+        <span class="slider"></span>
+      </label>
+    </div>
+
+    <div class="session-info" id="session-info" style="display:none">
+      <div class="session-name" id="session-name"></div>
+    </div>
+
+    <div class="next-session" id="next-session-row" style="display:none">
+      <div class="next-label">Next session</div>
+      <div class="next-value" id="next-session-value"></div>
+    </div>
+
+    <div class="settings-section">
+      <div class="settings-row">
+        <label class="settings-label" for="window-hours">Hide window</label>
+        <div class="settings-control">
+          <input type="range" id="window-hours" min="1" max="48" step="1" value="24">
+          <span id="window-hours-label">24h</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer">
+      Hides F1 posts from your timeline during race weekends
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
